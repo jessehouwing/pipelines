@@ -13,7 +13,7 @@ jobs:
   build: # make sure build/ci works properly
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     - name: Run L0 tests.
       run: |
         npm install
